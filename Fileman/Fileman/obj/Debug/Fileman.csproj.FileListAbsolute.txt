@@ -1,0 +1,32 @@
+C:\Users\lucas\OneDrive\Área de Trabalho\Jogo Pacman\Fileman\Fileman\bin\Debug\Fileman.exe.config
+C:\Users\lucas\OneDrive\Área de Trabalho\Jogo Pacman\Fileman\Fileman\bin\Debug\Fileman.exe
+C:\Users\lucas\OneDrive\Área de Trabalho\Jogo Pacman\Fileman\Fileman\bin\Debug\Fileman.pdb
+C:\Users\lucas\OneDrive\Área de Trabalho\Jogo Pacman\Fileman\Fileman\obj\Debug\Fileman.csproj.AssemblyReference.cache
+C:\Users\lucas\OneDrive\Área de Trabalho\Jogo Pacman\Fileman\Fileman\obj\Debug\Fileman.Form1.resources
+C:\Users\lucas\OneDrive\Área de Trabalho\Jogo Pacman\Fileman\Fileman\obj\Debug\Fileman.Properties.Resources.resources
+C:\Users\lucas\OneDrive\Área de Trabalho\Jogo Pacman\Fileman\Fileman\obj\Debug\Fileman.csproj.GenerateResource.cache
+C:\Users\lucas\OneDrive\Área de Trabalho\Jogo Pacman\Fileman\Fileman\obj\Debug\Fileman.csproj.CoreCompileInputs.cache
+C:\Users\lucas\OneDrive\Área de Trabalho\Jogo Pacman\Fileman\Fileman\obj\Debug\Fileman.exe
+C:\Users\lucas\OneDrive\Área de Trabalho\Jogo Pacman\Fileman\Fileman\obj\Debug\Fileman.pdb
+C:\Users\lucas\OneDrive\Área de Trabalho\Fileman\Fileman\bin\Debug\Fileman.exe.config
+C:\Users\lucas\OneDrive\Área de Trabalho\Fileman\Fileman\bin\Debug\Fileman.exe
+C:\Users\lucas\OneDrive\Área de Trabalho\Fileman\Fileman\bin\Debug\Fileman.pdb
+C:\Users\lucas\OneDrive\Área de Trabalho\Fileman\Fileman\obj\Debug\Fileman.csproj.AssemblyReference.cache
+C:\Users\lucas\OneDrive\Área de Trabalho\Fileman\Fileman\obj\Debug\Fileman.Form1.resources
+C:\Users\lucas\OneDrive\Área de Trabalho\Fileman\Fileman\obj\Debug\Fileman.Properties.Resources.resources
+C:\Users\lucas\OneDrive\Área de Trabalho\Fileman\Fileman\obj\Debug\Fileman.csproj.GenerateResource.cache
+C:\Users\lucas\OneDrive\Área de Trabalho\Fileman\Fileman\obj\Debug\Fileman.csproj.CoreCompileInputs.cache
+C:\Users\lucas\OneDrive\Área de Trabalho\Fileman\Fileman\obj\Debug\Fileman.exe
+C:\Users\lucas\OneDrive\Área de Trabalho\Fileman\Fileman\obj\Debug\Fileman.pdb
+C:\Users\lucas\OneDrive\Área de Trabalho\Fileman\Fileman\obj\Debug\Fileman.exe.config
+C:\Users\lucas\OneDrive\Área de Trabalho\Fileman\Fileman\Fileman\bin\Debug\Fileman.exe.config
+C:\Users\lucas\OneDrive\Área de Trabalho\Fileman\Fileman\Fileman\bin\Debug\Fileman.exe
+C:\Users\lucas\OneDrive\Área de Trabalho\Fileman\Fileman\Fileman\bin\Debug\Fileman.pdb
+C:\Users\lucas\OneDrive\Área de Trabalho\Fileman\Fileman\Fileman\obj\Debug\Fileman.csproj.AssemblyReference.cache
+C:\Users\lucas\OneDrive\Área de Trabalho\Fileman\Fileman\Fileman\obj\Debug\Fileman.exe.config
+C:\Users\lucas\OneDrive\Área de Trabalho\Fileman\Fileman\Fileman\obj\Debug\Fileman.Form1.resources
+C:\Users\lucas\OneDrive\Área de Trabalho\Fileman\Fileman\Fileman\obj\Debug\Fileman.Properties.Resources.resources
+C:\Users\lucas\OneDrive\Área de Trabalho\Fileman\Fileman\Fileman\obj\Debug\Fileman.csproj.GenerateResource.cache
+C:\Users\lucas\OneDrive\Área de Trabalho\Fileman\Fileman\Fileman\obj\Debug\Fileman.csproj.CoreCompileInputs.cache
+C:\Users\lucas\OneDrive\Área de Trabalho\Fileman\Fileman\Fileman\obj\Debug\Fileman.exe
+C:\Users\lucas\OneDrive\Área de Trabalho\Fileman\Fileman\Fileman\obj\Debug\Fileman.pdb
